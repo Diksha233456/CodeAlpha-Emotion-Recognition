@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data & Models (Heavy Files)
+data/ravdess/
+data/*.npz
+data/*.pkl
+data/*.json
+models/*.keras
+models/*.png
+
+# Logs & Temp
+*.log
+run_log.txt
+.streamlit/
+temp_*.wav
+temp_*.mp3
+temp_*.mpeg

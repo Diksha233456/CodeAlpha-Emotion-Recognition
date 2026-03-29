@@ -1,0 +1,17 @@
+# Speech Emotion Recognition — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+librosa==0.10.1
+numpy==1.26.4
+pandas==2.2.1
+scikit-learn==1.4.1
+tensorflow==2.16.1      # or tensorflow-cpu if no GPU
+matplotlib==3.8.3
+seaborn==0.13.2
+tqdm==4.66.2
+streamlit==1.32.0       # only needed for Step 8
+soundfile==0.12.1       # needed by librosa for .wav support
+audioread==3.0.1        # needed by librosa
+
+# Optional: for recording mic audio in Streamlit
+# streamlit-audiorecorder==0.0.5
